@@ -1,6 +1,6 @@
 # Netbox IDE
 
-**Netbox IDE** is a lightweight C# & .NET IDE: a native desktop code studio for ASP.NET Core, .NET and EF Core projects.
+**Netbox IDE** is a lightweight C# & .NET IDE for Windows: a native desktop code studio for ASP.NET Core, .NET and EF Core projects.
 
 **[Official website: nobotech.org/netbox](https://nobotech.org/netbox)** • **[Latest release](https://github.com/nobotech-labs/netbox-release/releases/latest)** • **[Nobotech](https://nobotech.org)**
 
@@ -13,11 +13,10 @@ Get the latest version from the [Releases](https://github.com/nobotech-labs/netb
 | Platform | File |
 |---|---|
 | Windows (x64) | `Netbox_<version>_x64-setup.exe` |
-| Linux (Debian / Ubuntu, x64) | `netbox_<version>_amd64.deb` |
 
 ## Requirements
 
-- Windows 10 / 11 (x64), or a Debian-based Linux (x64)
+- Windows 10 / 11 (x64). A Linux build is planned for a later release.
 - .NET SDK (8.0, 9.0 or later) for building and running .NET projects
 
 ## For the app
