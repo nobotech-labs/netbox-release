@@ -1,6 +1,10 @@
-# Netbox Releases
+# Netbox IDE
 
-Official binary releases and installers for **Netbox**, the lightweight, high-performance desktop IDE for C# and .NET.
+**Netbox IDE** is a lightweight C# & .NET IDE: a native desktop code studio for ASP.NET Core, .NET and EF Core projects.
+
+**[Official website: nobotech.org/netbox](https://nobotech.org/netbox)** • **[Latest release](https://github.com/nobotech-labs/netbox-release/releases/latest)** • **[Nobotech](https://nobotech.org)**
+
+This repository hosts the official binary releases and installers for Netbox IDE.
 
 ## Download
 
